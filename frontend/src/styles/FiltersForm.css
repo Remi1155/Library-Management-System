@@ -1,0 +1,159 @@
+/* Container principal du formulaire de filtres */
+.filters-container {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.filters-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.filters-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Grille des filtres - tout en vertical */
+.filters-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Chaque champ avec label à gauche et input à droite */
+.filters-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filters-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  min-width: 70px;
+  text-align: left;
+  flex-shrink: 0;
+}
+
+.filters-input,
+.filters-select {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  background-color: #ffffff;
+  color: #1f2937;
+  transition: border-color 0.2s ease;
+}
+
+.filters-input:focus,
+.filters-select:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.filters-input::placeholder {
+  color: #9ca3af;
+  font-size: 0.75rem;
+}
+
+.filters-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 12px;
+  padding-right: 30px;
+}
+
+/* Actions du formulaire */
+.filters-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.filters-btn {
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: center;
+  border: none;
+}
+
+.filters-btn-primary {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.filters-btn-primary:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.filters-btn-secondary {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+.filters-btn-secondary:hover:not(:disabled) {
+  background-color: #059669;
+}
+
+.filters-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Hover effects */
+.filters-input:hover,
+.filters-select:hover {
+  border-color: #9ca3af;
+}
+
+/* Responsive pour très petits écrans */
+@media (max-width: 480px) {
+  .filters-container {
+    padding: 12px;
+  }
+
+  .filters-field {
+    gap: 6px;
+  }
+
+  .filters-label {
+    min-width: 60px;
+    font-size: 0.7rem;
+  }
+
+  .filters-input,
+  .filters-select {
+    padding: 5px 8px;
+    font-size: 0.75rem;
+  }
+
+  .filters-btn {
+    padding: 6px 10px;
+    font-size: 0.7rem;
+  }
+}

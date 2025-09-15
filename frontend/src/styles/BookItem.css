@@ -1,0 +1,272 @@
+/* Container principal de chaque livre */
+.bookitem-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  list-style: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.bookitem-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-color: #d1d5db;
+}
+
+/* Header avec titre et bouton supprimer */
+.bookitem-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.bookitem-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+  flex: 1;
+  margin-right: 12px;
+}
+
+.bookitem-delete-btn {
+  background-color: #ef4444;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.bookitem-delete-btn:hover:not(:disabled) {
+  background-color: #dc2626;
+}
+
+.bookitem-delete-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Informations du livre */
+.bookitem-info {
+  margin-bottom: 10px;
+}
+
+.bookitem-author {
+  font-size: 0.875rem;
+  color: #6b7280;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.bookitem-meta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.bookitem-genre,
+.bookitem-year,
+.bookitem-price {
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background-color: #f3f4f6;
+  color: #4b5563;
+  border: 1px solid #e5e7eb;
+}
+
+.bookitem-price {
+  background-color: #ecfdf5;
+  color: #065f46;
+  border-color: #a7f3d0;
+  font-weight: 500;
+}
+
+/* Statut du livre */
+.bookitem-status {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin: 8px 0;
+}
+
+.bookitem-status-available {
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+.bookitem-status-borrowed {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+}
+
+.bookitem-status-late {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+/* Section livre emprunté */
+.bookitem-borrowed-section {
+  background-color: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.bookitem-borrower-info {
+  margin-bottom: 10px;
+}
+
+.bookitem-borrower-name,
+.bookitem-return-date {
+  font-size: 0.8rem;
+  color: #92400e;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Section emprunt disponible */
+.bookitem-borrow-section {
+  background-color: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.bookitem-borrower-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  background-color: white;
+}
+
+.bookitem-borrower-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.bookitem-borrower-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Boutons */
+.bookitem-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.bookitem-btn-return {
+  background-color: #10b981;
+  color: white;
+  width: 100%;
+  justify-content: center;
+}
+
+.bookitem-btn-return:hover:not(:disabled) {
+  background-color: #059669;
+}
+
+.bookitem-btn-borrow {
+  background-color: #3b82f6;
+  color: white;
+  flex-shrink: 0;
+}
+
+.bookitem-btn-borrow:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.bookitem-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive design */
+@media (max-width: 640px) {
+  .bookitem-card {
+    padding: 12px;
+  }
+
+  .bookitem-title {
+    font-size: 1rem;
+  }
+
+  .bookitem-meta {
+    gap: 8px;
+  }
+
+  .bookitem-genre,
+  .bookitem-year,
+  .bookitem-price {
+    font-size: 0.7rem;
+    padding: 1px 6px;
+  }
+
+  .bookitem-borrow-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .bookitem-btn-borrow {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .bookitem-delete-btn {
+    font-size: 0.7rem;
+    padding: 4px 8px;
+  }
+
+  .bookitem-borrower-name,
+  .bookitem-return-date {
+    font-size: 0.75rem;
+  }
+}
+
+/* Animation pour les changements d'état */
+.bookitem-card {
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

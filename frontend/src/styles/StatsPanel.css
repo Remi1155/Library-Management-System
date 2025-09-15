@@ -1,0 +1,29 @@
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stat-container {
+  /* background: white; */
+  /* padding: 1.5rem; */
+  /* border-radius: 12px; */
+  /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+  /* border: 1px solid #e5e7eb; */
+  /* margin-bottom: 2rem; */
+  /* width: 50%; */
+}
+
+.book-details {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+.book-label {
+  color: gray;
+}
